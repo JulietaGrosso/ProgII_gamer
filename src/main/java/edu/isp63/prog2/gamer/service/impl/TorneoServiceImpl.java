@@ -43,7 +43,10 @@ public class TorneoServiceImpl implements TorneoService {
 
   @Override
   public List<TorneoResponseDTO> buscarPorNombre(String nombreTorneo) {
-
+      return torneoRepository.findByNombreIgnoreCase(nombreTorneo)
+        .stream()
+        .map(this::toResponseDTO)
+        .toList();
   }
 
   @Override
@@ -60,8 +63,9 @@ public class TorneoServiceImpl implements TorneoService {
         torneo.getNombreTorneo(),
         torneo.getNombreJuego(),
         torneo.getPrecio(),
-        torneo.getPlataforma(),
-    )
+        torneo.getCupo(),
+        torneo.getPlataforma());
+    
   }
 
 

@@ -73,7 +73,6 @@ public class JugadorServiceImpl implements JugadorService {
         jugadorGuardado.getRango());
 
 
-    return null;
   }
 
 

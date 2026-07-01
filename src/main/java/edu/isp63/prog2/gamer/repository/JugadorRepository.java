@@ -8,7 +8,7 @@ import org.springframework.stereotype.Repository;
 public interface JugadorRepository extends JpaRepository<Jugador, Integer> {
 
   Jugador findByNickname(String nickname);
-  boolean existsByEmail(String email);
+  Boolean existsByEmail(String email);
 
 
 

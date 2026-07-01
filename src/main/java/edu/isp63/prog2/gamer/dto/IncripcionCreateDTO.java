@@ -2,7 +2,7 @@ package edu.isp63.prog2.gamer.dto;
 
 import jakarta.validation.constraints.NotNull;
 
-public record InccripcionCreateDTO(
+public record IncripcionCreateDTO(
 
     @NotNull(message = "El id del jugador es obligatorio")
     Integer jugadorId,

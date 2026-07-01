@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 import java.time.LocalDate;
 
 @Entity
-@Table(name = "inscripciones")
+@Table(name="Inscripciones")
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
@@ -21,15 +21,15 @@ public class Inscripcion {
   @ManyToOne
   @JoinColumn(name = "jugador_id", nullable = false,
                     foreignKey =
-                    @ForeignKey(foreignKeyDefinition = "FOREIGN KEY (jugador_id) REFERENCES jugadores(id)" +
-                        " ON DELETE CASCADE"))
+                    @ForeignKey(foreignKeyDefinition = "FOREIGNKEY=jugador_id REFERENCES jugadores(id)" +
+      " ON DELETE CASCADE "))
   private Jugador jugador;
 
   @ManyToOne
   @JoinColumn(name = "torneo_id", nullable = false,
                     foreignKey =
-                    @ForeignKey(foreignKeyDefinition = "FOREIGN KEY (torneo_id) REFERENCES torneos(id)" +
-                        " ON DELETE CASCADE"))
+                    @ForeignKey(foreignKeyDefinition = "FOREIGNKEY=torneo_id REFERENCES torneos(id)" +
+          " ON DELETE CASCADE "))
   private Torneo torneo;
 
   @Column(name = "fecha_inscripcion")

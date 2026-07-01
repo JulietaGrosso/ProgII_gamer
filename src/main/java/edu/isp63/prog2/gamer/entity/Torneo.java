@@ -7,18 +7,23 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.math.BigDecimal;
+
+import io.micrometer.common.lang.NonNull;
+
 @Entity
-@Table(name = "Torneos")
+@Table(name="Torneos")
 @Data //getters setters toString equals hashcode
 @NoArgsConstructor //constructor sin los arg
 @AllArgsConstructor // constructor con todos los argumentos
 public class Torneo {
-
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   private Integer id;
 
   @Column(name = "nombre_torneo", nullable = false, length = 100)
+  @NotBlank
+  @NonNull
   private String nombreTorneo;
 
   @Column(name = "nombre_juego", nullable = false, length = 50)
@@ -27,7 +32,7 @@ public class Torneo {
   private String nombreJuego;
 
   @Column(precision = 18, scale = 2)
-  private double precio;
+  private BigDecimal precio;
 
   private int cupo;
 

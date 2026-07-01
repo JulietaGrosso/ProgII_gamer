@@ -9,11 +9,8 @@ import java.util.List;
 public interface TorneoService {
 
   List<TorneoResponseDTO> listarTodosTorneos(Integer torneoId);
-
   TorneoResponseDTO crearTorneo(TorneoCreateDTO torneo);
-
   List<TorneoResponseDTO> buscarPorNombre(String nombreTorneo);
-
   List<TorneoResponseDTO> buscarPorPlataforma(String plataforma);
 
 
