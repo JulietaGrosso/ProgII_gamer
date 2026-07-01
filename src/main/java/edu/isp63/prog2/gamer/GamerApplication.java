@@ -16,7 +16,7 @@ public class GamerApplication {
 	}
 
 @Bean
-public CommandLineRunner commandLineRunner(ApplicationContext ctx) {
+public CommandLineRunner commandLineRunner() {
 	return args -> {
 		System.out.println("Iniciando Spring Boot en gamerApplication.");
 		};
